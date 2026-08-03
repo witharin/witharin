@@ -201,7 +201,7 @@ class ArinBanerjee:
 - Matplotlib visualisations of model predictions
 - scikit-learn · NumPy · pandas pipeline
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/witharin](https://github.com/witharin/Forest-Aerial-Images-Segmentation))
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/Forest-Aerial-Images-Segmentation)
 
 </td>
 </tr>
@@ -220,7 +220,7 @@ class ArinBanerjee:
 - Async Fetch API — efficient error handling
 - Responsive developer interface
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/witharin](https://github.com/witharin/PostMan-Clone))
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/PostMan-Clone)
 
 </td>
 <td width="50%">

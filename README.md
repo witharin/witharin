@@ -265,7 +265,7 @@ class ArinBanerjee:
 
 ```
 🔨 Building   → OrangeHRM Selenium POM automation framework
-📚 Learning   → Selenium + Java + TestNG | Jenkins CI/CD
+📚 Learning   → Playwright + JavaScript + Pytest | Jenkins CI/CD
 🎯 Targeting  → SDET · QA Automation Engineer · Python Developer
 📍 Location   → Kolkata, India | Open to Bengaluru / Remote / Hybrid
 ⚡ Available  → Immediate Joiner

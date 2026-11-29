@@ -179,7 +179,7 @@ class ArinBanerjee:
 
 > UI test automation framework built on **Page Object Model** architecture against OrangeHRM demo app
 
-- 13+ test cases across Login & Dashboard
+- 20+ test cases across Login & Dashboard
 - WebDriver Manager — zero config browser setup
 - HTML reports via pytest-html on every run
 - CI/CD ready via GitHub Actions

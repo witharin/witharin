@@ -159,7 +159,7 @@ class ArinBanerjee:
 - Fixed 5 recurring UI stability issues by moving to role and visible-text locators
 - Retry handling for API rate limits; full setup docs
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/REPLACE-WITH-DEMOQA-REPO-NAME)
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/demoqa-reqres-automation)
 
 </td>
 </tr>

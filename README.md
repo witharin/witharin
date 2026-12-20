@@ -187,7 +187,7 @@ class ArinBanerjee:
 
 ![Arin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=witharin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A9EFF&icon_color=4A9EFF&text_color=c9d1d9)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=witharin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A9EFF&text_color=c9d1d9)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=witharin&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A9EFF&text_color=c9d1d9)
 
 </td>
 </tr>
@@ -201,7 +201,7 @@ class ArinBanerjee:
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=witharin&theme=tokyonight&hide_border=true&background=0D1117&stroke=4A9EFF&ring=4A9EFF&fire=FF6C37&currStreakLabel=4A9EFF)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=witharin&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4A9EFF&line=0066CC&point=FF6C37)
+![Contribution Calendar](https://ghchart.rshah.org/4A9EFF/witharin)
 
 </div>
 

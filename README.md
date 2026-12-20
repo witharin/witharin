@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Arin Banerjee — QA Automation Engineer" width="100%"/>
+<img src="https://raw.githubusercontent.com/witharin/witharin/main/assets/banner.svg" alt="Arin Banerjee — QA Automation Engineer" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=4A9EFF&center=true&vCenter=true&width=640&lines=Breaking+software+before+users+do+%F0%9F%90%9B;Python+%7C+Selenium+%7C+Playwright+%7C+pytest;UI+%2B+API+test+automation+with+CI%2FCD+%F0%9F%9B%A0%EF%B8%8F;Open+to+SDET+%26+QA+Automation+roles+%F0%9F%9A%80" alt="Typing SVG" />
 
@@ -159,7 +159,7 @@ class ArinBanerjee:
 - Fixed 5 recurring UI stability issues by moving to role and visible-text locators
 - Retry handling for API rate limits; full setup docs
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/demoqa-reqres-automation)
+[![View Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/witharin/REPLACE-WITH-DEMOQA-REPO-NAME)
 
 </td>
 </tr>
